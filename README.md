@@ -3,7 +3,7 @@
 Web-app para **practicar cálculo mental** y **entrenar el razonamiento numérico del examen EPSO**, con el mismo diseño y las mismas funciones que la app de escritorio NachoMas.
 
 Es un sitio 100 % estático (HTML + CSS + JS, sin dependencias ni servidor): se publica tal cual en **GitHub Pages**.
-Acceso: https://nachuss.github.io/nachomath/
+Acceso: [https://nachuss.github.io/nachomath/](https://nachuss.github.io/NachoMath/)
 
 ## Qué incluye
 
@@ -47,7 +47,7 @@ Acceso: https://nachuss.github.io/nachomath/
      ```
 3. En el repositorio: **Settings → Pages → Build and deployment → Source: "Deploy from a branch"**,
    rama `main` y carpeta `/ (root)`. Pulsa **Save**.
-4. Tras uno o dos minutos la web estará en `https://nachuss.github.io/nachomath/`.
+4. Tras uno o dos minutos la web estará en `https://nachuss.github.io/NachoMath/`.
 
 ## Probar en local
 
