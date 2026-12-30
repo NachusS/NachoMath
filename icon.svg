@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1a6b"/><stop offset="1" stop-color="#1c6bd1"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M138 150 L168 96 L214 140 Z" fill="#a0642d"/>
+  <path d="M374 150 L344 96 L298 140 Z" fill="#a0642d"/>
+  <ellipse cx="256" cy="288" rx="150" ry="170" fill="#c98542"/>
+  <ellipse cx="256" cy="330" rx="96" ry="112" fill="#f3d9a8"/>
+  <circle cx="198" cy="228" r="58" fill="#fff"/>
+  <circle cx="314" cy="228" r="58" fill="#fff"/>
+  <circle cx="204" cy="232" r="26" fill="#1d1b3a"/>
+  <circle cx="308" cy="232" r="26" fill="#1d1b3a"/>
+  <circle cx="213" cy="222" r="9" fill="#fff"/>
+  <circle cx="317" cy="222" r="9" fill="#fff"/>
+  <path d="M232 266 L280 266 L256 308 Z" fill="#ff9f1c"/>
+  <text x="256" y="420" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="64" fill="#7c4dff">+ − × ÷</text>
+</svg>

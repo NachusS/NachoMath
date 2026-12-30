@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NachoMath</title>
+<meta name="description" content="NachoMath: practica sumas, restas, multiplicaciones y divisiones jugando, y entrena el razonamiento numérico del examen EPSO.">
+<meta name="theme-color" content="#2b1a6b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app"><noscript>NachoMath necesita JavaScript para funcionar.</noscript></div>
+<div id="calcwrap" hidden>
+  <div id="calc" class="calc" hidden>
+    <div id="cd" class="cd">0</div>
+    <div id="cg" class="cg"></div>
+  </div>
+  <button id="calctog" class="calctog" type="button" title="Calculadora" aria-label="Calculadora">🧮</button>
+</div>
+<script src="js/epso.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
