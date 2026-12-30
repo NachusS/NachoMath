@@ -46,7 +46,7 @@ Es un sitio 100 % estático (HTML + CSS + JS, sin dependencias ni servidor): se 
      ```
 3. En el repositorio: **Settings → Pages → Build and deployment → Source: "Deploy from a branch"**,
    rama `main` y carpeta `/ (root)`. Pulsa **Save**.
-4. Tras uno o dos minutos la web estará en `https://TU_USUARIO.github.io/nachomath/`.
+4. Tras uno o dos minutos la web estará en `https://nachuss.github.io/nachomath/`.
 
 ## Probar en local
 
