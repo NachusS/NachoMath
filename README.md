@@ -3,6 +3,7 @@
 Web-app para **practicar cálculo mental** y **entrenar el razonamiento numérico del examen EPSO**, con el mismo diseño y las mismas funciones que la app de escritorio NachoMas.
 
 Es un sitio 100 % estático (HTML + CSS + JS, sin dependencias ni servidor): se publica tal cual en **GitHub Pages**.
+Acceso: https://nachuss.github.io/nachomath/
 
 ## Qué incluye
 
